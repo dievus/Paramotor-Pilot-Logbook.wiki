@@ -1,6 +1,5 @@
 **Introduction**
-* Getting Started
-* Installation
+* [Installation](https://github.com/dievus/Paramotor-Pilot-Logbook/wiki/Installation)
 ***
 **Using the Paramotor Pilot Logbook**
 * Running the program
