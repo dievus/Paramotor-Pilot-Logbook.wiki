@@ -1,1 +1,0 @@
-# Paramotor Pilot Logbook

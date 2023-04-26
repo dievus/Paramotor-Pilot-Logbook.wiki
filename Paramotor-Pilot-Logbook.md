@@ -1,0 +1,5 @@
+Once upon a time I was an A-licensed skydiver, and my logbook was my life. The need to keep updated log information was vital, not just to record keeping, but also for personal development. Keeping track of my good jumps, bad jumps, successes, and failures was really important to developing skills. Prior to this, my logbook in the Army kept track of my parachute jumps for keeping current, so that I could earn my whopping $150 a month for hazard pay.
+
+Fast forward 12 years, and I recently started as a PPG trike pilot. Something I found to be lacking was a real push for logging jumps, shown through the small number of tools and ways to log and save flight information. While there are a couple of mobile apps that offer this, and some physical logbooks, I couldn't find anything of much value for a Windows desktop application.
+
+The **Paramotor Pilot Logbook** is my solution to a lack of those applications. The application is written in Python3, and can easily be ran from any Windows 10 or 11 PC. 
