@@ -4,7 +4,7 @@
 
 ***
 **Using the Paramotor Pilot Logbook**
-* Starting
+* Running the program
 * Adding your first flight
 * Importing an existing logbook
 * Exporting logs
