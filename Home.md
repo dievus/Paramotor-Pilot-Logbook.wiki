@@ -6,4 +6,4 @@ Once upon a time I was an A-licensed skydiver, and my logbook was my life. The n
 
 Fast forward 12 years, and I recently started as a PPG trike pilot. Something I found to be lacking was a real push for logging jumps, shown through the small number of tools and ways to log and save flight information. While there are a couple of mobile apps that offer this, and some physical logbooks, I couldn't find anything of much value for a Windows desktop application.
 
-PPL is my solution to a lack of those applications. Progressing as a paramotor pilot requires keeping track of things like number of flights and total flight hours. I have also found value in keeping track of notes from each flight so that I can see how I have progressed as a pilot over time. 
+PPL is my solution to a lack of those applications. Progressing as a paramotor pilot requires keeping track of things like number of flights and total flight hours, as well as timing for maintenance intervals on motors, frames, reserves, and gliders. I have also found value in keeping track of notes from each flight so that I can see how I have progressed as a pilot over time. 
