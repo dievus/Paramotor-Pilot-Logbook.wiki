@@ -1,3 +1,5 @@
 Installing is as simple as clicking this [link](https://github.com/dievus/Paramotor-Pilot-Logbook/archive/refs/heads/main.zip) to download the "Paramotor-Pilot-Logbook-main.zip" file. Once downloaded, unzip the file, open the directory, and double-click the "Paramotor-Pilot-Logbook.exe" file to open.
 
 You may find that Windows SmartScreen suggests not opening the file. This is because the file does not have a valid certificate chain. These are typically cost-prohibitive, and in order to provide this for free, the application is signed using a "self-signed" certificate. Just click on the "More info" button and "Run anyway."
+
+A SQLite3 database is generated the first time the file is ran. The database file is saved as **flight_data.db**. This file should be safeguarded as it will contain all of the flight information.
