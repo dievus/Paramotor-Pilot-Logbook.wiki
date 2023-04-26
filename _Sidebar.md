@@ -1,7 +1,6 @@
 **Introduction**
 * Getting Started
 * Installation
-
 ***
 **Using the Paramotor Pilot Logbook**
 * Running the program
@@ -9,3 +8,6 @@
 * Importing an existing logbook
 * Exporting logs
 * Deleting entries
+***
+**Supporting the Developer**
+* Ko-Fi
