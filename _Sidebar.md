@@ -1,9 +1,9 @@
-Introduction
+**Introduction**
 * Getting Started
 * Installation
 
 ***
-Using the Paramotor Pilot Logbook
+**Using the Paramotor Pilot Logbook**
 * Starting
 * Adding your first flight
 * Importing an existing logbook
