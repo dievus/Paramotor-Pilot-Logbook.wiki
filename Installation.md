@@ -19,4 +19,8 @@ Click on the Show more option, and select "Keep anyway."
 
 You may find that Windows SmartScreen suggests not opening the file. This is because the file does not have a valid developer certificate chain. These are typically cost-prohibitive, and in order to provide this for free, the application is signed using a "self-signed" certificate. Just click on the "More info" button and "Run anyway."
 
-A SQLite3 database is generated the first time the file is ran. The database file is saved as **flight_data.db**. This file should be safeguarded as it will contain all of the flight information.
+![Defender SmartScreen](https://raw.githubusercontent.com/dievus/Paramotor-Pilot-Logbook/main/images/smartscreen_warning.png)
+
+### **File Generation**
+
+A SQLite3 database is generated the first time the file is ran. The database file is saved as **flight_data.db**. This file should be safeguarded as it will contain all of the flight information. If you delete or otherwise lose this file you will lose all flight data associated with your logbook.
