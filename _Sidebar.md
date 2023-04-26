@@ -6,5 +6,4 @@
 * [Exporting logs](https://github.com/dievus/Paramotor-Pilot-Logbook/wiki/Exporting-Logs)
 * [Deleting entries](https://github.com/dievus/Paramotor-Pilot-Logbook/wiki/Deleting-Entries)
 ***
-**Supporting the Developer**
-* Ko-Fi
+[Supporting the Developer](https://github.com/dievus/Paramotor-Pilot-Logbook/wiki/Supporting-the-Developer)
