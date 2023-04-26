@@ -2,7 +2,7 @@
 * [Installation](https://github.com/dievus/Paramotor-Pilot-Logbook/wiki/Installation)
 * [Running the program](https://github.com/dievus/Paramotor-Pilot-Logbook/wiki/Running-PPL)
 * [Adding your first flight](https://github.com/dievus/Paramotor-Pilot-Logbook/wiki/Adding-Your-First-Flight)
-* Importing an existing logbook
+* [Importing an existing logbook](https://github.com/dievus/Paramotor-Pilot-Logbook/wiki/Importing-an-Existing-Logbook)
 * Exporting logs
 * Deleting entries
 ***
